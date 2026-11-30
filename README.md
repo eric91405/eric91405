@@ -30,9 +30,9 @@
 
 | Project | Description | Tech |
 |---|---|---|
-| [삐약뱅크](https://github.com/eric91405/piyak-bank-ios) | 실시간 시급 적산과 캐릭터 육성을 결합한 iOS·watchOS 앱입니다. Apple Watch 동기화, 인앱결제, 위젯, 온디바이스 AI를 지원합니다. | `Swift` `SwiftUI` `SwiftData` `watchOS` |
+| [삐약뱅크](https://github.com/eric91405/piyak-bank-ios) | 근무 시간을 기록하고 모은 포인트로 병아리의 3D 방을 꾸미는 iPhone·Apple Watch·위젯 앱입니다. 혼자 기획부터 App Store 출시까지 맡아 1.0.2까지 업데이트했습니다. | `Swift` `SwiftUI` `SwiftData` `SceneKit` `watchOS` |
 | [오늘의빵](https://github.com/eric91405/todaybread-front) | 주변 빵집 탐색부터 장바구니와 결제까지 지원하는 Flutter 기반 지역 빵집 플랫폼입니다. 지도·위치·API·Firebase 알림 기능을 구현했습니다. | `Flutter` `Dart` `Firebase` `REST API` |
-| [ERSync](https://github.com/Hansung-ERsync/ersync-front-app) | 구급대원과 응급의료기관을 연결하는 응급환자 이송 지원 앱입니다. 환자 평가, 병원 탐색, 이송 요청과 진행 상태 관리를 지원합니다. | `Flutter` `Riverpod` `Dio` `Clean Architecture` |
+| [ERSync](https://github.com/Hansung-ERsync/ersync-front-web) | 응급환자 이송 요청을 근처 병원들에 동시에 보내고 수용 상태를 실시간으로 주고받는 플랫폼입니다. 4인 팀 팀장으로 병원 관계자용 웹과 관리자 웹을 개발했습니다. | `Next.js` `React` `TypeScript` `SSE` |
 
 <br />
 
